@@ -1,0 +1,1 @@
+![](https://github.com/ajayramesh23/ubiquitous-eureka/blob/master/algorithm.png?raw=true)
